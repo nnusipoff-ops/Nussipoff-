@@ -1,14 +1,13 @@
 {
   "name": "nussipoff",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "Nussipoff project utilities",
-  "exports": {
-    "./auth": "./src/auth.js"
-  },
+  "description": "Nussipoff web workspace with HeyGen API connection",
   "scripts": {
-    "check": "node --check src/auth.js"
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check src/auth.js && node --check public/app.js"
   },
   "engines": {
     "node": ">=20"
