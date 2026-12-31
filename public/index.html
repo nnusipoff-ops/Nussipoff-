@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b10">
+  <meta name="description" content="Nussipoff — панель подключения HeyGen API">
+  <title>Nussipoff — HeyGen workspace</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Nussipoff home"><span class="brand-mark">N</span><span>NUSSIPOFF<span class="brand-dot">.</span></span></a>
+    <span class="top-label">CREATOR WORKSPACE</span>
+    <span class="status"><i></i><span id="top-status">НЕ ПОДКЛЮЧЕНО</span></span>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span></span> YOUR CREATIVE CONTROL ROOM</div>
+      <h1>Идеи становятся<br><em>движением.</em></h1>
+      <p class="intro">Единое пространство для работы с HeyGen. Подключи аккаунт, чтобы начать управлять своими инструментами.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="panel-heading">
+        <div><div class="section-kicker">01 / CONNECTION</div><h2>Подключение HeyGen</h2></div>
+        <div class="provider"><span class="provider-symbol">H</span><span>HEYGEN API</span></div>
+      </div>
+
+      <div id="connect-view">
+        <label for="api-key">API KEY</label>
+        <div class="key-field"><input id="api-key" type="password" placeholder="Вставь API-ключ HeyGen" autocomplete="off" spellcheck="false"><button id="toggle-key" class="eye-button" type="button" aria-label="Показать ключ">ПОКАЗАТЬ</button></div>
+        <p class="hint">Ключ отправляется на сервер только для проверки и хранится в памяти текущей сессии. Он не сохраняется в GitHub.</p>
+        <button id="connect-button" class="primary-button" type="button"><span>Подключить аккаунт</span><b>↗</b></button>
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+        <a class="help-link" href="https://platform.heygen.com/api-keys" target="_blank" rel="noreferrer">Где получить API-ключ? <span>↗</span></a>
+      </div>
+
+      <div id="account-view" hidden>
+        <div class="connected-banner"><span class="check">✓</span><div><strong>Аккаунт подключён</strong><small>HeyGen API отвечает успешно</small></div><span class="live-pill">LIVE</span></div>
+        <div class="profile"><div class="avatar" id="avatar-letter">H</div><div><strong id="user-name">HeyGen user</strong><small id="user-email">Аккаунт HeyGen</small></div></div>
+        <div class="stats">
+          <div class="stat"><small>ТИП ОПЛАТЫ</small><strong id="billing-type">—</strong></div>
+          <div class="stat"><small>ОСТАТОК БАЛАНСА</small><strong id="balance">—</strong></div>
+          <div class="stat"><small>ПЛАН</small><strong id="plan">—</strong></div>
+        </div>
+        <button id="disconnect-button" class="secondary-button" type="button">Отключить аккаунт</button>
+      </div>
+      <div class="panel-footer"><span><i></i> SECURE SESSION</span><span>POWERED BY HEYGEN</span></div>
+    </section>
+
+    <section class="feature-row">
+      <div><span>01</span><strong>Private by design</strong><small>Ключ не попадает в браузерное хранилище</small></div>
+      <div><span>02</span><strong>Direct API check</strong><small>Проверка через официальный HeyGen API</small></div>
+      <div><span>03</span><strong>Ready to expand</strong><small>Основа для будущих инструментов</small></div>
+    </section>
+    <footer><span>© 2026 NUSSIPOFF</span><span>BUILT FOR CREATION</span></footer>
+  </main>
+</body>
+</html>
