@@ -1,0 +1,16 @@
+{
+  "name": "nussipoff",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Nussipoff project utilities",
+  "exports": {
+    "./auth": "./src/auth.js"
+  },
+  "scripts": {
+    "check": "node --check src/auth.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
